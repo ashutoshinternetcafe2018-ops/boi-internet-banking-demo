@@ -8,13 +8,54 @@
 *{box-sizing:border-box}body{margin:0;font:14px Arial,Helvetica,sans-serif;color:var(--ink);background:var(--bg)}button,input,select{font:inherit}button{cursor:pointer}.demo{background:#fff3df;color:#8a4b00;text-align:center;padding:8px;font-size:12px;font-weight:bold;letter-spacing:.3px}.top{background:white;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:13px 4%;gap:20px}.brand{display:flex;align-items:center;gap:12px}.logo{width:44px;height:44px;border-radius:50%;background:var(--blue);color:white;display:grid;place-items:center;font-weight:bold;font-size:19px;border:4px solid #e6f3ff}.brand strong{display:block;color:var(--navy);font-size:20px}.brand small{color:var(--muted)}.topright{display:flex;align-items:center;gap:16px;color:var(--muted)}.topright button,.outline{border:1px solid var(--line);background:white;color:var(--blue);padding:9px 13px;border-radius:7px}.navwrap{background:var(--blue);padding:0 3%;position:relative;z-index:5}.nav{display:flex;align-items:stretch;gap:0;overflow:visible}.navitem{position:relative}.navbtn{background:transparent;border:0;color:white;padding:16px 13px;font-weight:600;white-space:nowrap}.navbtn:hover,.navitem:focus-within .navbtn{background:#0b67b6}.dropdown{display:none;position:absolute;top:100%;left:0;background:white;min-width:225px;box-shadow:0 8px 22px #153b5b26;border:1px solid var(--line);border-radius:0 0 8px 8px;padding:7px}.navitem:hover .dropdown,.navitem:focus-within .dropdown{display:block}.dropdown button{display:block;width:100%;text-align:left;border:0;background:white;padding:11px;border-radius:5px;color:var(--ink)}.dropdown button:hover{background:var(--sky);color:var(--blue)}.wrap{max-width:1280px;margin:24px auto;padding:0 22px}.welcome{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:20px}.welcome h1{font-size:24px;margin:0 0 6px;color:var(--navy)}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.card{background:white;border:1px solid var(--line);border-radius:12px;padding:18px;box-shadow:0 3px 12px #173c5b08}.metric{display:flex;justify-content:space-between;align-items:center}.metric .ico{width:42px;height:42px;border-radius:11px;background:var(--sky);display:grid;place-items:center;font-size:21px}.metric small{color:var(--muted)}.metric h2{margin:12px 0 4px;font-size:23px;color:var(--navy)}.section{margin-top:20px}.section h2{font-size:18px;color:var(--navy);margin:0 0 13px}.two{display:grid;grid-template-columns:1.5fr 1fr;gap:16px}.quick{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.quick button{background:#f8fbff;border:1px solid var(--line);border-radius:9px;padding:14px 8px;color:var(--blue);font-weight:600}.quick button span{display:block;font-size:22px;margin-bottom:7px}.table{width:100%;border-collapse:collapse}.table th,.table td{padding:12px 10px;text-align:left;border-bottom:1px solid var(--line)}.table th{background:#f4f9fe;color:var(--navy);font-size:12px}.positive{color:#18834a}.negative{color:#c04b3d}.btn{background:var(--orange);border:0;color:white;padding:11px 17px;border-radius:7px;font-weight:bold}.primary{background:var(--blue);color:white;border:0;padding:11px 16px;border-radius:7px}.page{display:none}.page.active{display:block}.pagehead{display:flex;justify-content:space-between;align-items:center;margin-bottom:17px}.pagehead h1{margin:0;color:var(--navy);font-size:23px}.formgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:780px}.field label{display:block;font-weight:bold;margin-bottom:6px;color:#3d5369}.field input,.field select{width:100%;padding:11px;border:1px solid #cbd9e6;border-radius:7px;background:white}.field.full{grid-column:1/-1}.notice{padding:12px 14px;background:#eef7ff;border-left:4px solid var(--blue);border-radius:6px;margin:12px 0;color:#315675}.login{min-height:calc(100vh - 35px);display:grid;place-items:center;padding:25px;background:linear-gradient(130deg,#eaf5ff,#fff 55%,#fff2e5)}.loginbox{width:min(440px,100%);background:white;border:1px solid var(--line);box-shadow:0 14px 38px #163c5b1c;border-radius:16px;padding:30px}.loginbox h1{color:var(--navy);margin:12px 0 5px}.loginbox .field{margin:16px 0}.loginbox .primary{width:100%;padding:13px}.loginbox .brand{justify-content:center}.hidden{display:none!important}.pill{display:inline-block;padding:5px 9px;border-radius:20px;background:#e8f5ed;color:#187443;font-size:11px;font-weight:bold}.footer{text-align:center;color:var(--muted);padding:25px;font-size:12px}.hamb{display:none}
 @media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}.nav{overflow-x:auto}.navbtn{padding:14px 10px}.two{grid-template-columns:1fr}}
 @media(max-width:600px){.top{padding:10px 14px}.brand strong{font-size:16px}.topright .hide{display:none}.wrap{padding:0 13px;margin:17px auto}.grid{gap:9px}.card{padding:13px}.metric h2{font-size:19px}.quick{grid-template-columns:repeat(2,1fr)}.welcome{align-items:flex-start;flex-direction:column}.formgrid{grid-template-columns:1fr}.field.full{grid-column:auto}.table{font-size:12px}.table th,.table td{padding:9px 6px}.navwrap{padding:0 6px}.navbtn{font-size:12px}.loginbox{padding:23px}}
+
+/* BOI-inspired visual refresh */
+:root{--blue:#00529b;--navy:#003b71;--sky:#e8f4ff;--orange:#f58220;--ink:#173653;--line:#d7e5f2;--bg:#f2f7fc}
+body{background:linear-gradient(180deg,#edf6ff 0,#f7faff 310px,#f4f8fc 100%);font-family:"Segoe UI",Arial,sans-serif}
+.demo{background:linear-gradient(90deg,#fff2df,#fff9ef,#fff2df);border-bottom:1px solid #f5d6b1;color:#8c4b0b;letter-spacing:.65px}
+.top{padding:17px 4%;background:linear-gradient(105deg,#fff 0%,#f7fbff 72%,#fff5e9 100%);box-shadow:0 3px 18px #0b4b7b0c}
+.brand{gap:13px}.brand strong{font-size:21px;letter-spacing:.15px}.brand small{display:block;margin-top:4px;letter-spacing:.55px;text-transform:uppercase;font-size:10px;font-weight:700;color:#66819a}
+.logo{width:58px;height:48px;border-radius:12px;background:linear-gradient(135deg,#00529b,#0879c9);border:0;box-shadow:0 5px 13px #00529b35;position:relative;font-size:0;overflow:hidden}
+.logo:before{content:"";position:absolute;width:24px;height:24px;left:7px;top:12px;background:linear-gradient(135deg,#ff9a22 0 48%,#fff 49% 54%,#f58220 55%);clip-path:polygon(50% 0,61% 35%,100% 50%,61% 65%,50% 100%,39% 65%,0 50%,39% 35%);filter:drop-shadow(0 1px 1px #003b71)}
+.logo:after{content:"BOI";position:absolute;right:6px;top:15px;color:#fff;font-size:15px;font-weight:900;letter-spacing:-.6px}
+.navwrap{background:linear-gradient(90deg,#003b71,#005ba8 55%,#0875bd);box-shadow:0 5px 16px #063b7020}
+.navbtn{font-size:13px;letter-spacing:.1px;padding:17px 14px}.navbtn:hover,.navitem:focus-within .navbtn{background:#ffffff1b}
+.dropdown{border-top:3px solid var(--orange);box-shadow:0 14px 32px #052f5430}
+.wrap{max-width:1360px;margin:28px auto}
+.welcome{background:linear-gradient(110deg,#004b8e 0%,#0878bd 62%,#f58220 145%);border-radius:17px;padding:25px 28px;color:white;box-shadow:0 12px 26px #064b8526;position:relative;overflow:hidden}
+.welcome:after{content:"";position:absolute;right:7%;top:-70px;width:230px;height:230px;border:1px solid #ffffff35;border-radius:50%;box-shadow:0 0 0 25px #ffffff0c,0 0 0 55px #ffffff08}
+.welcome h1{color:#fff;font-size:27px}.welcome .muted{color:#e1f1ff}.welcome .pill{position:relative;z-index:1;background:#ffffff20;color:white;border:1px solid #ffffff45}
+.grid{gap:18px}
+.card{border:1px solid #e0eaf3;border-radius:15px;box-shadow:0 7px 22px #17496c0c;transition:transform .18s,box-shadow .18s}
+.card:hover{box-shadow:0 12px 28px #17496c14}
+.metric{min-height:136px;position:relative;overflow:hidden;background:linear-gradient(145deg,#fff 0%,#f5faff 100%)}
+.metric:after{content:"";position:absolute;right:-22px;bottom:-42px;width:112px;height:112px;border-radius:50%;background:#e9f4ff}
+.metric .ico{position:relative;z-index:1;background:linear-gradient(145deg,#e4f2ff,#fff);color:#00529b;border:1px solid #d8eafa}
+.metric h2{font-size:25px;letter-spacing:-.4px}
+.section h2,.card h2{letter-spacing:.1px}
+.quick button{min-height:94px;border-radius:12px;background:linear-gradient(145deg,#fff,#f0f7ff);border:1px solid #dceaf6;box-shadow:0 3px 8px #0a4b7b08;transition:.18s}
+.quick button:hover{transform:translateY(-2px);border-color:#8fc5ef;background:#eaf5ff}
+.quick button span{color:#f58220}
+.login{background:radial-gradient(circle at 12% 16%,#d6ebff 0,transparent 30%),radial-gradient(circle at 90% 85%,#ffe4c7 0,transparent 28%),linear-gradient(135deg,#eaf5ff,#fff 52%,#fff4e9);position:relative;overflow:hidden}
+.login:before,.login:after{content:"";position:absolute;border:1px solid #0b67b51b;border-radius:50%;width:430px;height:430px;left:-180px;bottom:-260px;box-shadow:0 0 0 28px #0b67b508,0 0 0 60px #0b67b505}
+.login:after{left:auto;bottom:auto;right:-190px;top:-270px;border-color:#f5822030}
+.loginbox{position:relative;z-index:1;border:1px solid #dceaf6;border-radius:20px;padding:36px;box-shadow:0 22px 55px #124b751c;background:#ffffffed;backdrop-filter:blur(8px)}
+.loginbox .brand{justify-content:flex-start;margin-bottom:26px}.loginbox h1{font-size:25px}.loginbox .notice{background:linear-gradient(100deg,#eef7ff,#fff7ed);border-left-color:var(--orange)}
+.loginbox .primary{background:linear-gradient(90deg,#00529b,#0877bd);box-shadow:0 6px 15px #00529b30}
+.primary{background:linear-gradient(90deg,#00529b,#0877bd)}.btn{background:linear-gradient(90deg,#f58220,#f99a35)}
+.pill{background:#e8f5ed;color:#187443}
+.pagehead h1{font-size:25px}
+.table th{background:#edf6ff}
+.footer{background:#eaf3fb;border-top:1px solid #d8e7f4;margin-top:30px}
+@media(max-width:600px){.welcome{padding:20px;border-radius:13px}.welcome h1{font-size:21px}.top{padding:12px}.logo{width:52px;height:44px}.loginbox{padding:25px}.brand strong{font-size:18px}}
+
 </style>
 </head>
 <body>
 <div class="demo">DEMO WEBSITE • NOT AN OFFICIAL BANK OF INDIA WEBSITE • DO NOT ENTER REAL BANKING CREDENTIALS</div>
 <div id="login" class="login">
  <div class="loginbox">
-  <div class="brand"><div class="logo">BOI</div><div><strong>BOI Omni Neo</strong><small>Internet Banking Demo</small></div></div>
+  <div class="brand"><div class="logo" aria-label="BOI star emblem"></div><div><strong>BOI Omni Neo</strong><small>Internet Banking Demo</small></div></div>
   <h1>Welcome to Internet Banking</h1><p class="muted">Sign in to explore the sample dashboard.</p>
   <div class="notice">Use any dummy User ID and password. This demo does not contact the bank or save credentials.</div>
   <form id="loginform"><div class="field"><label> User ID </label><input id="uid" placeholder="Enter demo User ID" required autocomplete="off"></div><div class="field"><label> Password </label><input id="pwd" type="password" placeholder="Enter any demo password" required></div><button class="primary" type="submit">Login to Demo</button></form>
@@ -22,7 +63,7 @@
  </div>
 </div>
 <div id="app" class="hidden">
- <header class="top"><div class="brand"><div class="logo">BOI</div><div><strong>BOI Omni Neo</strong><small>Internet Banking</small></div></div><div class="topright"><span class="hide">🔔 Notifications</span><span class="hide">English ▾</span><button onclick="logout()">Logout ↗</button></div></header>
+ <header class="top"><div class="brand"><div class="logo" aria-label="BOI star emblem"></div><div><strong>BOI Omni Neo</strong><small>Internet Banking</small></div></div><div class="topright"><span class="hide">🔔 Notifications</span><span class="hide">English ▾</span><button onclick="logout()">Logout ↗</button></div></header>
  <div class="navwrap"><nav class="nav" id="nav">
   <div class="navitem"><button class="navbtn" onclick="showPage('dashboard')">Dashboard</button></div>
   <div class="navitem"><button class="navbtn">Accounts ▾</button><div class="dropdown"><button onclick="showPage('summary')">Account Summary</button><button onclick="showPage('statement')">Account Statement</button><button onclick="showPage('cheque')">Cheque Services</button></div></div>
