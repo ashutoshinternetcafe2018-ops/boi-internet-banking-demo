@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#a9d9ff"/><stop offset=".55" stop-color="#e8f6ff"/><stop offset="1" stop-color="#fff"/></linearGradient>
+ <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#9edaff"/><stop offset=".42" stop-color="#1478bd"/><stop offset="1" stop-color="#034477"/></linearGradient>
+ <linearGradient id="side" x2="1" y2="0"><stop stop-color="#0b4e84"/><stop offset="1" stop-color="#72c4f3"/></linearGradient>
+ <linearGradient id="wave" x2="0" y2="1"><stop stop-color="#0576c8"/><stop offset="1" stop-color="#003d7e"/></linearGradient>
+ <filter id="shadow"><feGaussianBlur stdDeviation="9"/></filter>
+</defs>
+<rect width="1000" height="560" fill="url(#sky)"/>
+<g opacity=".5" fill="#fff"><ellipse cx="180" cy="72" rx="130" ry="25"/><ellipse cx="250" cy="60" rx="90" ry="26"/><ellipse cx="680" cy="48" rx="160" ry="30"/></g>
+<ellipse cx="535" cy="500" rx="440" ry="28" fill="#4d91bd" opacity=".2" filter="url(#shadow)"/>
+<!-- tower -->
+<path d="M470 60 L710 0 L710 415 L470 468Z" fill="url(#side)" stroke="#d5efff" stroke-width="5"/>
+<path d="M470 60 L710 0 L710 415 L470 468Z" fill="url(#glass)" opacity=".65"/>
+<path d="M470 60L710 0M470 126L710 67M470 192L710 134M470 258L710 201M470 324L710 268M470 390L710 335" stroke="#c9edff" stroke-width="5" opacity=".75"/>
+<path d="M510 50V458M555 39V449M600 27V439M645 16V428M690 5V418" stroke="#bce8ff" stroke-width="4" opacity=".7"/>
+<!-- front lower wing -->
+<path d="M150 250L470 160L470 470L150 510Z" fill="url(#glass)" stroke="#d4efff" stroke-width="5"/>
+<path d="M150 250L470 160L470 470L150 510Z" fill="#0876b8" opacity=".25"/>
+<path d="M150 310L470 225M150 380L470 300M150 450L470 375" stroke="#c4eaff" stroke-width="5" opacity=".8"/>
+<path d="M205 235V503M270 216V494M335 198V484M400 180V474" stroke="#c4eaff" stroke-width="5" opacity=".8"/>
+<path d="M150 250L470 160L470 205L150 295Z" fill="#06477c" opacity=".65"/>
+<!-- logo fascia -->
+<path d="M480 248L688 195L688 300L480 355Z" fill="#03477e" opacity=".9"/>
+<text x="518" y="303" fill="#fff" font-family="Arial,sans-serif" font-size="62" font-weight="bold" transform="skewY(-14)">BOI</text>
+<g transform="translate(663 229) rotate(-13)"><path d="M0-46L10-12L43 0L10 12L0 46L-10 12L-43 0L-10-12Z" fill="#f58220" stroke="#fff" stroke-width="4"/><circle r="8" fill="#fff"/></g>
+<!-- landscaping -->
+<g fill="#318b45"><circle cx="110" cy="458" r="53"/><circle cx="153" cy="444" r="45"/><circle cx="805" cy="438" r="57"/><circle cx="855" cy="454" r="44"/><circle cx="900" cy="430" r="52"/></g>
+<g fill="#57aa4f"><circle cx="86" cy="432" r="32"/><circle cx="125" cy="414" r="31"/><circle cx="825" cy="408" r="34"/><circle cx="878" cy="414" r="33"/></g>
+<path d="M0 505Q190 470 360 515T720 505T1000 490V560H0Z" fill="#eaf7ff"/>
+<path d="M0 520Q230 485 430 526T820 513T1000 500" fill="none" stroke="#f58220" stroke-width="14"/>
+<path d="M0 535Q220 500 420 541T820 528T1000 515" fill="none" stroke="url(#wave)" stroke-width="32"/>
+</svg>
