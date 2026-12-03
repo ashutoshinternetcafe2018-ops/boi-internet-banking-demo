@@ -49,21 +49,70 @@ body{background:linear-gradient(180deg,#edf6ff 0,#f7faff 310px,#f4f8fc 100%);fon
 .footer{background:#eaf3fb;border-top:1px solid #d8e7f4;margin-top:30px}
 @media(max-width:600px){.welcome{padding:20px;border-radius:13px}.welcome h1{font-size:21px}.top{padding:12px}.logo{width:52px;height:44px}.loginbox{padding:25px}.brand strong{font-size:18px}}
 
+
+/* Reference-matched BOI Omni Neo composition */
+:root{--blue:#0755a0;--navy:#063b78;--deep:#003b7a;--sky:#eaf5ff;--orange:#f58220;--ink:#123d70;--line:#d6e6f5;--bg:#edf6ff}
+body{font-family:"Segoe UI",Arial,sans-serif;background:#edf6ff;color:#103d73}
+.demo{position:relative;z-index:9;padding:6px 10px;background:#fff4e5;color:#914d08;font-size:10px;letter-spacing:.7px}
+.brand{gap:10px}.logo{width:54px;height:47px;border-radius:0;background:transparent;border:0;box-shadow:none;position:relative;overflow:visible;font-size:0}
+.logo:before{content:"★";position:absolute;left:39px;top:-3px;color:#f58220;font-size:35px;text-shadow:0 1px 0 #9b4e00;transform:rotate(-12deg)}
+.logo:after{content:"BOI";position:absolute;left:0;top:8px;color:#0872bd;font-size:25px;font-weight:900;letter-spacing:-1.5px}
+.brand strong{font-size:22px;letter-spacing:-.8px;color:#0872bd}.brand small{display:block;font-size:10px;color:#16477c;font-weight:700}
+.top{background:linear-gradient(100deg,#fff 0%,#f6fbff 75%,#e7f5ff 100%);padding:13px 2.5%;border-bottom:1px solid #c9e1f5}
+.topright{gap:20px;color:#12447b;font-weight:600}.topright button{border-color:#b6d5ef;color:#0755a0}
+.navwrap{background:linear-gradient(90deg,#004b91,#0873c2);padding:0 1.7%;border-bottom:4px solid #f58220}
+.nav{justify-content:space-between}.navbtn{padding:15px 12px;font-size:13px}.navitem:first-child .navbtn{background:linear-gradient(90deg,#ff9d18,#f58220);border-radius:7px 7px 0 0}
+.dropdown{border-top:3px solid #f58220}
+.wrap{max-width:1500px;padding:0 25px;margin:0 auto}
+.welcome{background:linear-gradient(100deg,#eaf5ffdd,#eaf5ffb0),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 300'%3E%3Cdefs%3E%3ClinearGradient id='g' x2='1' y2='1'%3E%3Cstop stop-color='%23065a9e'/%3E%3Cstop offset='1' stop-color='%230e9bdb'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath fill='%2392c9ed' d='M0 250L140 190 250 220 390 75 510 110 620 20 900 120V300H0Z' opacity='.35'/%3E%3Cpath fill='url(%23g)' d='M390 300V95L510 20 660 75V300Z' opacity='.78'/%3E%3Cpath fill='%230b4b86' d='M510 300V55L660 75V300Z' opacity='.55'/%3E%3Cg stroke='%23d8f1ff' stroke-width='3' opacity='.7'%3E%3Cpath d='M420 112H630M420 155H645M420 198H650M420 241H655M460 75V300M510 48V300M560 52V300M610 65V300'/%3E%3C/g%3E%3C/svg%3E") center/cover no-repeat;border-radius:0;padding:24px 12px;margin:0 -25px 16px;min-height:150px;color:#063b78;box-shadow:none}
+.welcome h1{color:#06417f;font-size:28px}.welcome .muted{color:#1c5b91}.welcome:after{display:none}
+.grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.card{border:1px solid #d8e8f6;border-radius:14px;box-shadow:0 5px 16px #06477b10}
+.metric{min-height:130px;border-bottom:4px solid #0873c2}.metric:nth-child(2){border-bottom-color:#f58220}.metric:nth-child(3){border-bottom-color:#0873c2}
+.metric .ico{border-radius:50%;width:55px;height:55px;background:#e2f2ff;border:1px solid #c6e4fb;color:#0764ac}
+.metric h2{font-size:24px}
+.section{margin-top:16px}.section h2{font-size:17px;color:#06417f}
+.quick{grid-template-columns:repeat(4,1fr);gap:8px}.quick button{background:linear-gradient(#fff,#eef7ff);border:1px solid #d7e8f7;min-height:84px;color:#064d91}.quick button span{color:#0874c3}
+.table th{background:#eaf4fd}.pill{background:#e5f5eb;color:#19824a}
+.footer{background:#06478d;color:#fff;margin-top:0;padding:18px}
+.login{display:block;min-height:calc(100vh - 24px);padding:0;background:#eaf5ff;overflow:hidden}
+.loginhead{height:92px;background:linear-gradient(100deg,#fff,#f3faff);display:flex;align-items:center;justify-content:space-between;padding:0 3.3%;border-bottom:1px solid #cfe5f8;position:relative}
+.loginhead:after{content:"";position:absolute;bottom:-12px;left:0;right:0;height:18px;background:linear-gradient(175deg,transparent 0 40%,#bfe2fb 42%,#e8f5ff 75%);pointer-events:none}
+.loginbrand{display:flex;align-items:center;gap:16px}.loginbrand .wordmark{font-size:28px;font-weight:800;color:#0874bd;letter-spacing:-1.5px}.loginbrand .wordmark b{color:#f58220}.loginbrand .bankname{border-left:2px solid #16477c;padding-left:24px;font-size:24px;font-weight:700;color:#073d78}
+.loginlinks{display:flex;gap:22px;align-items:center;color:#073d78;font-weight:600;font-size:13px}
+.loginhero{position:relative;min-height:570px;display:grid;grid-template-columns:1.25fr .85fr;gap:24px;align-items:center;padding:32px 3.5% 45px;background:linear-gradient(105deg,#eff8ff 0%,#d8efff 52%,#b7dcf7 100%);overflow:hidden}
+.loginhero:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 52% 40%,#fff8 0,transparent 40%),linear-gradient(180deg,transparent 70%,#f4fbff 100%);pointer-events:none}
+.loginart{position:relative;z-index:1;min-height:470px;display:flex;flex-direction:column;justify-content:center;padding:0 0 100px}
+.loginart h2{font-size:40px;line-height:1.05;margin:0 0 6px;color:#073d7a;max-width:550px}.loginart h2 span{display:block;color:#0878c9;font-size:43px}.loginart .tagline{font-size:22px;font-weight:700;font-style:italic;color:#123f75;margin-top:18px}.loginart .tagline em{font-style:normal;color:#f58220;padding:0 8px}
+.loginart .subline{font-size:19px;font-weight:600;color:#12477c;margin-top:20px}
+.bankbuilding{position:absolute;z-index:-1;right:0;bottom:30px;width:min(64%,650px);height:330px;clip-path:polygon(28% 24%,60% 0,100% 20%,100% 100%,0 100%,0 58%);background:linear-gradient(120deg,#c6eaff 0 8%,#0a6eb2 9% 52%,#064b88 53% 100%);box-shadow:inset 0 0 50px #fff8}
+.bankbuilding:before{content:"";position:absolute;inset:20px 0 0;background:repeating-linear-gradient(90deg,transparent 0 48px,#c7ecff 49px 52px),repeating-linear-gradient(0deg,transparent 0 45px,#c7ecff 46px 49px);opacity:.75}
+.bankbuilding:after{content:"BOI  ★";position:absolute;top:42px;left:40%;font-size:37px;font-weight:900;color:#fff;text-shadow:0 2px 5px #00365d}
+.features{position:absolute;bottom:0;left:0;right:0;display:grid;grid-template-columns:repeat(4,1fr);background:#ffffffd9;border-radius:22px;padding:14px 8px;box-shadow:0 8px 24px #0b5b9630;backdrop-filter:blur(7px)}
+.features div{text-align:center;border-right:1px solid #a8cce8;color:#07529b;font-weight:700;font-size:13px;padding:5px}.features div:last-child{border:0}.features b{display:block;font-size:28px;margin-bottom:5px;color:#0874c3}
+.loginbox{width:min(100%,510px);justify-self:end;padding:28px 30px;border:1px solid #d5e9f8;border-radius:22px;box-shadow:0 16px 35px #07518b30;background:#fffffff2}
+.loginbox .brand{justify-content:flex-start;margin:0 0 18px}.loginbox h1{font-size:24px;color:#073d7a;margin:0}.loginbox .field{margin:13px 0}.loginbox .field input{height:52px;border:1px solid #cbdce9;border-radius:10px;padding:12px 16px;font-size:15px}
+.loginbox .notice{font-size:11px}.loginbox .primary{height:52px;border-radius:28px;font-size:17px;background:linear-gradient(90deg,#07539e,#087bd0)}
+.loginbox .links{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:12px;color:#07529b;text-decoration:underline;margin:16px 0}
+.loginbox .register{width:100%;border:1px solid #075ba8;border-radius:25px;background:#f8fcff;color:#07529b;padding:13px;font-weight:700}
+.loginbottom{display:grid;grid-template-columns:1.15fr 1fr 1.5fr 1.1fr;gap:15px;padding:16px 3%;background:#f4faff;color:#06427e;font-size:12px;font-weight:600;border-top:1px solid #cce3f7}
+.loginbottom div{border-right:1px solid #9fc4e4;padding:4px 12px}.loginbottom div:last-child{border:0}
+.loginlegal{background:#06478d;color:white;padding:14px 3%;font-size:12px;display:flex;justify-content:space-between}
+@media(max-width:950px){.loginhero{grid-template-columns:1fr;gap:16px}.loginart{min-height:300px;padding-bottom:100px}.loginbox{justify-self:center}.bankbuilding{width:70%;height:250px}.loginlinks{display:none}.loginbottom{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.loginhead{height:72px;padding:0 14px}.loginbrand .wordmark{font-size:19px}.loginbrand .bankname{font-size:14px;padding-left:10px}.loginhero{padding:22px 14px;min-height:auto}.loginart{min-height:270px;padding-bottom:100px}.loginart h2{font-size:28px}.loginart h2 span{font-size:31px}.loginart .tagline{font-size:17px}.loginart .subline{font-size:15px}.bankbuilding{width:78%;height:190px;bottom:25px}.bankbuilding:after{font-size:24px}.features{grid-template-columns:repeat(4,1fr);padding:7px 3px}.features div{font-size:9px;padding:3px}.features b{font-size:19px}.loginbox{padding:20px 17px;border-radius:16px}.loginbottom{grid-template-columns:1fr 1fr;padding:10px}.loginbottom div{font-size:10px;padding:5px}.loginlegal{font-size:9px;padding:12px;gap:8px}.wrap{padding:0 12px}.welcome{margin:0 -12px 12px;padding:22px 14px;min-height:130px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.metric{min-height:115px}.nav{justify-content:flex-start}.navbtn{padding:13px 9px;font-size:11px}}
+
 </style>
 </head>
 <body>
 <div class="demo">DEMO WEBSITE • NOT AN OFFICIAL BANK OF INDIA WEBSITE • DO NOT ENTER REAL BANKING CREDENTIALS</div>
 <div id="login" class="login">
- <div class="loginbox">
-  <div class="brand"><div class="logo" aria-label="BOI star emblem"></div><div><strong>BOI Omni Neo</strong><small>Internet Banking Demo</small></div></div>
-  <h1>Welcome to Internet Banking</h1><p class="muted">Sign in to explore the sample dashboard.</p>
-  <div class="notice">Use any dummy User ID and password. This demo does not contact the bank or save credentials.</div>
-  <form id="loginform"><div class="field"><label> User ID </label><input id="uid" placeholder="Enter demo User ID" required autocomplete="off"></div><div class="field"><label> Password </label><input id="pwd" type="password" placeholder="Enter any demo password" required></div><button class="primary" type="submit">Login to Demo</button></form>
-  <p class="muted" style="font-size:12px;text-align:center;margin-top:18px">For demonstration only • No real transactions</p>
- </div>
+ <div class="loginhead"><div class="loginbrand"><div class="wordmark">BOI <b>★</b> Omni<span style="color:#f58220">neo</span><small style="display:block;font-size:10px;text-align:right;color:#16477c">Bank of India</small></div><div class="bankname">Bank of India</div></div><div class="loginlinks"><span>☎ Customer Care<br>1800 103 1906</span><span>◎ English⌄</span><span>A⁺ A⁻</span></div></div>
+ <div class="loginhero"><div class="loginart"><h2>Welcome to<br>Bank of India<span>Internet Banking</span></h2><div class="tagline">Safe <em>•</em> Secure <em>•</em> Convenient</div><div class="subline">Banking at your fingertips...<br>anytime, anywhere</div><div class="bankbuilding"></div><div class="features"><div><b>✓</b>Secure<br>Transactions</div><div><b>◷</b>24×7<br>Banking</div><div><b>ϟ</b>Instant<br>Services</div><div><b>♧</b>Trusted<br>Banking Partner</div></div></div>
+ <div class="loginbox"><div class="brand"><div class="logo"></div><div><strong>Login to Internet Banking</strong><small>Access your account securely</small></div></div><div class="notice">DEMO ONLY — Use dummy details. This is not the official Bank of India login.</div><form id="loginform"><div class="field"><label>User ID / Customer ID</label><input id="uid" placeholder="Enter demo User ID" required autocomplete="off"></div><div class="field"><label>Password</label><input id="pwd" type="password" placeholder="Enter any demo password" required></div><div class="field"><label>Demo security code</label><input placeholder="Enter any 4 characters" required></div><button class="primary" type="submit">⇥ &nbsp; Login</button></form><div class="links"><span>Forgot User ID?</span><span>Forgot Password?</span><span>Unlock User ID?</span></div><button class="register" type="button" onclick="alert('Demo registration preview only')">♟ &nbsp; New User Registration</button></div></div>
+ <div class="loginbottom"><div>🛡 Security Tips<br>Never share your OTP, Password or Personal Details with anyone.</div><div>▤ Quick Links<br>FAQs &nbsp; | &nbsp; Help &nbsp; | &nbsp; Contact Us</div><div>☎ Our Digital Services<br>e-KYC &nbsp; | &nbsp; Address Change &nbsp; | &nbsp; Service Requests</div><div>Download Our Mobile App<br>Banking on the Go　▶　●</div></div><div class="loginlegal"><span>© 2026 BOI Omni Neo UI DEMO. Not an official Bank of India website.</span><span>Privacy Policy　|　Terms & Conditions　|　Disclaimer</span></div>
 </div>
 <div id="app" class="hidden">
- <header class="top"><div class="brand"><div class="logo" aria-label="BOI star emblem"></div><div><strong>BOI Omni Neo</strong><small>Internet Banking</small></div></div><div class="topright"><span class="hide">🔔 Notifications</span><span class="hide">English ▾</span><button onclick="logout()">Logout ↗</button></div></header>
+ <header class="top"><div class="brand"><div class="logo"></div><div><strong>Omni<span style="color:#f58220">neo</span></strong><small>Bank of India · Relationship beyond banking</small></div></div><div class="topright"><span class="hide">⌕ Search Accounts, Payments, Services</span><span class="hide">☎ Customer Care 1800 103 1906</span><span class="hide">🔔</span><span class="hide">👤 Welcome, Demo Customer⌄</span><button onclick="logout()">Logout ↗</button></div></header>
  <div class="navwrap"><nav class="nav" id="nav">
   <div class="navitem"><button class="navbtn" onclick="showPage('dashboard')">Dashboard</button></div>
   <div class="navitem"><button class="navbtn">Accounts ▾</button><div class="dropdown"><button onclick="showPage('summary')">Account Summary</button><button onclick="showPage('statement')">Account Statement</button><button onclick="showPage('cheque')">Cheque Services</button></div></div>
@@ -77,18 +126,19 @@ body{background:linear-gradient(180deg,#edf6ff 0,#f7faff 310px,#f4f8fc 100%);fon
  </nav></div>
  <main class="wrap">
  <section id="dashboard" class="page active">
-  <div class="welcome"><div><h1>Good evening, Demo Customer 👋</h1><div class="muted">Welcome to your BOI Omni Neo demo dashboard</div></div><span class="pill">● Demo account</span></div>
+  <div class="welcome"><div><h1>Good Evening, Demo Customer</h1><div class="muted">Last Login: Demo session only　|　Welcome to BOI Omni Neo Internet Banking</div></div><span class="pill">✓ Your Demo Account is Secure</span></div>
   <div class="grid">
-   <div class="card metric"><div><small>Total Balance</small><h2>₹ 2,45,680.50</h2><small>Across sample accounts</small></div><div class="ico">₹</div></div>
-   <div class="card metric"><div><small>Savings Account</small><h2>₹ 1,85,680</h2><small>•••• 4821</small></div><div class="ico">🏦</div></div>
-   <div class="card metric"><div><small>Deposits</small><h2>₹ 60,000</h2><small>2 active deposits</small></div><div class="ico">🔒</div></div>
-   <div class="card metric"><div><small>Credit Card Available</small><h2>₹ 74,500</h2><small>Sample limit ₹1,00,000</small></div><div class="ico">💳</div></div>
+   <div class="card metric"><div><small> Savings Account</small><h2>₹ 48,750.00</h2><small>XXXX XXXX 1234</small></div><div class="ico">▣</div></div>
+   <div class="card metric"><div><small>Current Account</small><h2>₹ 1,25,320.00</h2><small>XXXX XXXX 5678</small></div><div class="ico">▤</div></div>
+   <div class="card metric"><div><small>Fixed Deposit</small><h2>₹ 2,00,000.00</h2><small>XXXX XXXX 9012</small></div><div class="ico">♙</div></div>
+   <div class="card metric" style="background:linear-gradient(135deg,#07539e,#0879c8);color:white"><div><small style="color:#d8efff">Quick Actions</small><h2 style="color:white;font-size:18px">Banking Services</h2><small style="color:white">Transfer · Bill · Recharge · Cheque</small></div><div class="ico">ϟ</div></div>
   </div>
-  <div class="section two"><div class="card"><h2>Quick Services</h2><div class="quick">
-   <button onclick="showPage('transfer')"><span>⇄</span>Fund Transfer</button><button onclick="showPage('statement')"><span>▤</span>Statement</button><button onclick="showPage('bills')"><span>🧾</span>Pay Bills</button><button onclick="showPage('emi')"><span>💳</span>EMI Conversion</button>
-   <button onclick="showPage('fd')"><span>🔐</span>Open FD</button><button onclick="showPage('cheque')"><span>📘</span>Cheque Book</button><button onclick="showPage('service')"><span>⚙️</span>Services</button><button onclick="showPage('profile')"><span>👤</span>My Profile</button>
-  </div></div><div class="card"><h2>Account Snapshot</h2><p><b>Primary Savings</b><br><span class="muted">A/c ending 4821</span><h2>₹ 1,85,680.50</h2></p><hr style="border:0;border-top:1px solid var(--line)"><p><b>Monthly Savings</b><br><span class="muted">A/c ending 1976</span><h2>₹ 60,000.00</h2></p></div></div>
-  <div class="section card"><h2>Recent Transactions</h2><table class="table"><thead><tr><th>Date</th><th>Description</th><th>Reference</th><th>Amount</th><th>Status</th></tr></thead><tbody><tr><td>02 Dec 2026</td><td>Online Shopping</td><td>DEMO48291</td><td class="negative">- ₹2,450</td><td><span class="pill">Success</span></td></tr><tr><td>01 Dec 2026</td><td>Salary Credit</td><td>DEMO77120</td><td class="positive">+ ₹48,000</td><td><span class="pill">Success</span></td></tr><tr><td>29 Nov 2026</td><td>Electricity Bill</td><td>DEMO11203</td><td class="negative">- ₹1,280</td><td><span class="pill">Success</span></td></tr></tbody></table></div>
+  <div class="section two"><div class="card"><h2>Recent Transactions</h2><table class="table"><thead><tr><th>Date</th><th>Description</th><th>Transaction Type</th><th>Amount (₹)</th><th>Status</th></tr></thead><tbody><tr><td>02 Dec 2026</td><td>UPI Payment - Demo Store</td><td>Payment</td><td class="negative">-1,299.00</td><td><span class="pill">Success</span></td></tr><tr><td>01 Dec 2026</td><td>NEFT Credit - ABC Ltd</td><td>Credit</td><td class="positive">+50,000.00</td><td><span class="pill">Success</span></td></tr><tr><td>29 Nov 2026</td><td>Electricity Bill</td><td>Payment</td><td class="negative">-862.00</td><td><span class="pill">Success</span></td></tr><tr><td>28 Nov 2026</td><td>IMPS Transfer - Demo</td><td>Transfer</td><td class="negative">-5,000.00</td><td><span class="pill">Success</span></td></tr></tbody></table></div>
+   <div class="card"><h2>My Beneficiaries</h2><div class="quick"><button onclick="showPage('beneficiary')"><span>RK</span>Ramesh Kumar</button><button onclick="showPage('beneficiary')"><span>SP</span>Suresh Patel</button><button onclick="showPage('beneficiary')"><span>MZ</span>Manish Zala</button><button onclick="showPage('beneficiary')"><span>＋</span>Manage</button></div></div></div>
+  <div class="section card"><h2>Quick Services</h2><div class="quick">
+   <button onclick="showPage('transfer')"><span>⇄</span>Fund Transfer</button><button onclick="showPage('bills')"><span>▤</span>Bill Payment</button><button onclick="showPage('recharge')"><span>▣</span>Recharge</button><button onclick="showPage('cheque')"><span>▤</span>Cheque Book</button>
+   <button onclick="showPage('kyc')"><span>▣</span>e-KYC / Re-KYC</button><button onclick="showPage('profile')"><span>⌂</span>Address Change</button><button onclick="showPage('service')"><span>⚙</span>Service Requests</button><button onclick="showPage('statement')"><span>▤</span>Statements & Documents</button>
+  </div></div>
  </section>
  <section id="contentpage" class="page"><div class="pagehead"><h1 id="ptitle">Service</h1><button class="outline" onclick="showPage('dashboard')">← Dashboard</button></div><div id="pbody"></div></section>
  </main><div class="footer">BOI Omni Neo UI concept • Fictional sample data • Not affiliated with Bank of India • No real banking service</div>
